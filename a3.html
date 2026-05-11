@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الدورات</title>
+
+<style>
+:root{
+    --bg1:#0B1220;
+    --bg2:#111C33;
+    --card: rgba(255,255,255,0.06);
+    --border: rgba(255,255,255,0.12);
+    --text:#FFFFFF;
+    --muted: rgba(255,255,255,0.75);
+    --accent:#38BDF8;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial;
+    direction: rtl;
+    background: radial-gradient(circle at top, var(--bg2), var(--bg1));
+    color: var(--text);
+}
+
+/* ===== الهيرو ===== */
+.hero {
+    position: relative;
+    height: 280px;
+    background: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* تعتيم أقوى لزيادة وضوح النص */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+}
+
+/* نص الهيرو */
+.hero-content {
+    position: relative;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 40px; /* تكبير الخط */
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.8);
+}
+
+.hero p {
+    margin-top: 10px;
+    color: #ffffff;
+    opacity: 0.9;
+    font-size: 16px;
+}
+
+/* ===== المحتوى ===== */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+/* ===== الكروت ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+/* كارد */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(56,189,248,0.5);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    background: linear-gradient(135deg, #38BDF8, #3B82F6);
+    color: white;
+    font-weight: bold;
+}
+
+/* ===== نبذة الموقع ===== */
+.about {
+    margin-top: 50px;
+}
+
+.about-box {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 18px;
+    padding: 25px;
+    backdrop-filter: blur(14px);
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+.about-box h2 {
+    margin-bottom: 10px;
+}
+
+.about-box p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>📚 الدورات</h1>
+        <p>منصة تعليمية احترافية لتعلم اللغة الإنجليزية خطوة بخطوة</p>
+    </div>
+</div>
+
+<!-- الكورسات -->
+<div class="container">
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>🟢 المبتدئ</h3>
+            <p>تعلم الأساسيات من الصفر بطريقة سهلة وبسيطة.</p>
+            <a href="#">ابدأ الآن</a>
+        </div>
+
+        <div class="card">
+            <h3>🟡 المتوسط</h3>
+            <p>تطوير مهارات المحادثة والقواعد بشكل احترافي.</p>
+            <a href="#">ابدأ الآن</a>
+        </div>
+
+        <div class="card">
+            <h3>🔴 المتقدم</h3>
+            <p>إتقان اللغة بطلاقة واحترافية عالية.</p>
+            <a href="#">ابدأ الآن</a>
+        </div>
+
+    </div>
+
+    <!-- نبذة عن الموقع -->
+    <div class="about">
+
+        <div class="about-box">
+            <h2>💡 فكرة الموقع</h2>
+            <p>
+                هذا الموقع تم تصميمه لمساعدة الطلاب على تعلم اللغة الإنجليزية بطريقة سهلة ومنظمة.
+                يعتمد على تقسيم الدروس إلى مستويات (مبتدئ - متوسط - متقدم)
+                بحيث يتمكن المستخدم من التطور خطوة بخطوة حتى يصل إلى الاحتراف.
+                الهدف هو جعل التعلم بسيط، ممتع، وفعال بدون تعقيد.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

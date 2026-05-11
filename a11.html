@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>تأكيد الاشتراك</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    margin:0;
+    direction:rtl;
+    color:white;
+    background: radial-gradient(circle at top, #111C33, #0B1220);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===== الصندوق ===== */
+.box{
+    text-align:center;
+    padding:40px;
+    width:90%;
+    max-width:500px;
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:20px;
+    backdrop-filter:blur(12px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* علامة الصح */
+.check{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#22C55E,#38BDF8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    font-size:40px;
+}
+
+/* النص */
+h1{
+    margin-top:20px;
+    font-size:28px;
+}
+
+p{
+    opacity:0.75;
+    margin-top:10px;
+}
+
+/* زر */
+a{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 20px;
+    border-radius:12px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    background:linear-gradient(135deg,#38BDF8,#3B82F6);
+    transition:0.3s;
+}
+
+a:hover{
+    transform:scale(1.05);
+}
+
+/* معلومات الاشتراك */
+.info{
+    margin-top:20px;
+    font-size:14px;
+    opacity:0.7;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+    <div class="check">✔</div>
+
+    <h1>تم الاشتراك بنجاح 🎉</h1>
+
+    <p>مرحبًا بك في المنصة، تم تفعيل حسابك ويمكنك الآن البدء في التعلم</p>
+
+    <a href="dashboard.html">🚀 الدخول إلى لوحة التعلم</a>
+
+    <div class="info">
+        رقم الاشتراك: #2026-ENG-001
+    </div>
+
+</div>
+
+</body>
+</html>

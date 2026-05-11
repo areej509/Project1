@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الاشتراكات</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    margin:0;
+    direction:rtl;
+    background: radial-gradient(circle at top, #111C33, #0B1220);
+    color:white;
+}
+
+/* ===== العنوان ===== */
+.header{
+    text-align:center;
+    padding:60px 20px 20px;
+}
+
+.header h1{
+    margin:0;
+    font-size:36px;
+}
+
+.header p{
+    margin-top:10px;
+    opacity:0.75;
+}
+
+/* ===== الحاوية ===== */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ===== الباقات ===== */
+.pricing{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:22px;
+}
+
+/* ===== الكارد ===== */
+.plan{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,0.35);
+    transition:0.3s;
+}
+
+.plan:hover{
+    transform:translateY(-8px);
+    border-color:#38BDF8;
+}
+
+/* الصورة */
+.plan img{
+    width:100%;
+    height:140px;
+    object-fit:cover;
+}
+
+/* المحتوى */
+.content{
+    padding:20px;
+    text-align:center;
+}
+
+.plan h3{
+    margin:10px 0;
+    font-size:18px;
+}
+
+.price{
+    font-size:28px;
+    color:#38BDF8;
+    margin:10px 0;
+    font-weight:bold;
+}
+
+.plan ul{
+    list-style:none;
+    padding:0;
+    margin:10px 0;
+    color:rgba(255,255,255,0.75);
+    font-size:14px;
+    line-height:2;
+}
+
+/* ===== الأزرار ===== */
+.btn-free{
+    display:block;
+    margin-top:15px;
+    padding:12px;
+    width:100%;
+    border-radius:12px;
+    text-decoration:none;
+    text-align:center;
+    font-weight:bold;
+    color:white;
+    background:linear-gradient(135deg,#22C55E,#16A34A);
+    transition:0.3s;
+}
+
+.btn-free:hover{
+    transform:scale(1.05);
+}
+
+.btn-pay{
+    display:block;
+    margin-top:10px;
+    padding:12px;
+    width:100%;
+    border-radius:12px;
+    text-decoration:none;
+    text-align:center;
+    font-weight:bold;
+    color:white;
+    background:linear-gradient(135deg,#38BDF8,#3B82F6);
+    transition:0.3s;
+}
+
+.btn-pay:hover{
+    transform:scale(1.05);
+}
+
+/* ===== CTA ===== */
+.cta{
+    margin-top:60px;
+    text-align:center;
+    padding:45px 20px;
+    background:rgba(255,255,255,0.04);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:18px;
+}
+
+.cta h2{
+    margin-bottom:10px;
+    font-size:28px;
+}
+
+.cta p{
+    opacity:0.75;
+    margin-bottom:20px;
+}
+
+.cta a{
+    display:inline-block;
+    padding:14px 26px;
+    border-radius:12px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    background:linear-gradient(135deg,#22C55E,#38BDF8);
+    transition:0.3s;
+}
+
+.cta a:hover{
+    transform:scale(1.05);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <h1>💳 الاشتراكات</h1>
+    <p>اختر الباقة المناسبة وابدأ رحلتك التعليمية الآن</p>
+</div>
+
+<div class="container">
+
+    <div class="pricing">
+
+        <div class="plan">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+            <div class="content">
+                <h3>الباقة المجانية</h3>
+                <div class="price">0$</div>
+                <ul>
+                    <li>دروس محدودة</li>
+                    <li>مستوى مبتدئ</li>
+                    <li>بدون دعم</li>
+                </ul>
+
+                <a href="a9.html" class="btn-free">ابدأ مجاناً</a>
+            </div>
+        </div>
+
+        <div class="plan">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d">
+            <div class="content">
+                <h3>الباقة المتقدمة</h3>
+                <div class="price">9.99$</div>
+                <ul>
+                    <li>جميع المستويات</li>
+                    <li>اختبارات</li>
+                    <li>دعم جزئي</li>
+                </ul>
+
+                <a href="a11.html" class="btn-pay">اشترك الآن</a>
+            </div>
+        </div>
+
+        <div class="plan">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+            <div class="content">
+                <h3>الباقة الاحترافية</h3>
+                <div class="price">19.99$</div>
+                <ul>
+                    <li>كل المحتوى</li>
+                    <li>شهادة</li>
+                    <li>دعم كامل</li>
+                </ul>
+
+                <a href="a11.html" class="btn-pay">اشترك الآن</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="cta">
+        <h2>🚀 لا تفوّت الفرصة!</h2>
+        <p>ابدأ الآن وطور مستواك في اللغة الإنجليزية خطوة بخطوة</p>
+        <a href="a9.html">ابدأ رحلتك الآن</a>
+    </div>
+
+</div>
+
+</body>
+</html>

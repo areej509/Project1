@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لوحة التعلم</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    margin:0;
+    direction:rtl;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ===== خلفية فخمة ===== */
+.bg{
+    position:fixed;
+    inset:0;
+    background: linear-gradient(-45deg,#0B1220,#111C33,#1E3A8A,#0F172A);
+    background-size:400% 400%;
+    animation: move 12s ease infinite;
+    z-index:-2;
+}
+
+@keyframes move{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* ===== الهيدر ===== */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,0.15);
+}
+
+header img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    border:2px solid #38BDF8;
+}
+
+header .user{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* ===== العنوان ===== */
+.hero{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.hero h1{
+    margin:0;
+}
+
+.hero p{
+    opacity:0.8;
+}
+
+/* ===== التقدم ===== */
+.progress{
+    width:80%;
+    max-width:600px;
+    height:10px;
+    background:rgba(255,255,255,0.1);
+    margin:20px auto;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress div{
+    width:65%;
+    height:100%;
+    background:linear-gradient(135deg,#38BDF8,#3B82F6);
+}
+
+/* ===== الدروس ===== */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:18px;
+    padding:20px;
+    backdrop-filter:blur(12px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:#38BDF8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 15px;
+    border-radius:10px;
+    text-decoration:none;
+    color:white;
+    background:linear-gradient(135deg,#38BDF8,#3B82F6);
+}
+
+/* ===== الفيديو ===== */
+.video{
+    margin-top:40px;
+    text-align:center;
+}
+
+.video-box{
+    width:90%;
+    max-width:700px;
+    height:380px;
+    margin:auto;
+    border-radius:15px;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,0.15);
+}
+
+.video-box iframe{
+    width:100%;
+    height:100%;
+}
+
+/* ===== الفوتر ===== */
+footer{
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+    background:rgba(0,0,0,0.4);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- ===== الهيدر ===== -->
+<header>
+
+    <div>📘 لوحة التعلم</div>
+
+    <div class="user">
+        <span>مرحبًا 👋</span>
+        <img src="IMG_1863 2.png">
+    </div>
+
+</header>
+
+<!-- ===== العنوان ===== -->
+<section class="hero">
+    <h1>🚀 استمر في التعلم</h1>
+    <p>أنت الآن داخل المحتوى الكامل بعد الاشتراك</p>
+
+    <div class="progress">
+        <div></div>
+    </div>
+
+    <p>نسبة التقدم: 65%</p>
+</section>
+
+<!-- ===== الدروس ===== -->
+<div class="container">
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>📘 الدرس 1</h3>
+            <p>أساسيات النطق</p>
+            <a href="https://youtu.be/r4oIBU7M2GQ?si=QGjm89rpYA5wHC6o" class="btn">ابدأ</a>
+        </div>
+
+        <div class="card">
+            <h3>📗 الدرس 2</h3>
+            <p>الكلمات الأساسية</p>
+            <a href="https://youtu.be/-9eiu6F1T78?si=OtTyyY5FPFlslnfk" class="btn">ابدأ</a>
+        </div>
+
+        <div class="card">
+            <h3>📕 الدرس 3</h3>
+            <p>المحادثة اليومية</p>
+            <a href="https://youtu.be/-bLTifwgqis?si=GGSWrcTN5F8UDocp" class="btn">ابدأ</a>
+        </div>
+
+        <div class="card">
+            <h3>📙 الدرس 4</h3>
+            <p>اختبار المستوى</p>
+            <a href="https://youtu.be/2SN6ZttsAR8?si=OfVe86uuvCT9zz2-" class="btn">ابدأ</a>
+        </div>
+
+    </div>
+
+    <!-- ===== الفيديو ===== -->
+    <div class="video">
+
+        <h2>🎥 شرح الدرس</h2>
+
+        <div class="video-box">
+            <iframe 
+                src="https://www.youtube.com/embed/hrD_rHPDhIY" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <div style="margin-top:15px;">
+            <a href="https://youtu.be/hrD_rHPDhIY" target="_blank"
+               class="btn">
+               🔗 فتح الفيديو في يوتيوب
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===== الفوتر ===== -->
+<footer>
+    © 2026 Learn English - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
